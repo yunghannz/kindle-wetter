@@ -1,0 +1,6 @@
+.DS_Store
+.venv/
+vorschau/ausgabe/
+vorschau/fonts/
+*.raw
+kindle/termine.txt

@@ -1,0 +1,10 @@
+# Countdowns: Datum und der Satzteil, der hinter "X Tage" steht.
+# Optional am Ende ein Lucide-Icon in eckigen Klammern, z. B. [plane] (Liste GLYPH in wetter.lua).
+# Ein "!" am Zeilenanfang zeigt den Termin immer an. "jährlich MM-TT" wiederholt sich jedes Jahr.
+# Vergangene Termine werden ausgeblendet.
+# Kopieren nach termine.txt und anpassen. termine.txt bleibt außerhalb von Git.
+jährlich 12-24 bis Weihnachten [tree-pine]
+2027-02-01 bis zu den Winterferien [mountain-snow]
+2027-03-22 bis zu den Osterferien [luggage]
+2027-07-01 bis zu den Sommerferien [sun]
+! 2027-10-11 bis zum Urlaub [plane]
